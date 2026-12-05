@@ -15,8 +15,9 @@
   <!-- Portfolio badge: put your real site URL in href, then uncomment.
   <a href="https://YOUR-PORTFOLIO-URL" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
   -->
-  <!-- Keep username= as the FIRST parameter: the browser blocker matches on it. -->
-  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=RaviGoyani99&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile Views" /></a>
+  <!-- Hidden view counter: style=pixel is invisible to visitors but still counts them.
+       Keep username= as the FIRST parameter: the browser extension matches on it. -->
+  <img src="https://komarev.com/ghpvc/?username=RaviGoyani99&label=Profile+Views&color=blueviolet&style=pixel" alt="" />
 </p>
 
 ---
